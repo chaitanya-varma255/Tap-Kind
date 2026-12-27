@@ -1,0 +1,50 @@
+01   /   TapKind
+What if a student can tap one large button, but finding words on a keyboard takes too long?
+
+02   /   The idea
+TapKind learns three rhythms for three short classroom messages. It uses timing alone, so a microphone is unnecessary.
+
+03   /   First try
+Two quick taps, a pause, then one more tap. The pad counts each press.
+
+04   /   Check first
+The preview says “Please repeat that.” Nothing is spoken automatically. The student can check the words first.
+
+05   /   Voice
+Speak phrase uses a local English voice when available. The words stay on screen even without a voice. This walkthrough is silent.
+
+06   /   New rhythm
+Now try three evenly spaced taps. Same button, different message.
+
+07   /   One more
+Reverse the first pattern. A long gap followed by a short one asks for a break.
+
+08   /   Ambiguity
+What if the timing falls between two rhythms? Here the gaps are 380 and 620 milliseconds.
+
+09   /   No guess
+The model rejects the ambiguous pattern. Speak phrase is disabled until there is a clearer match.
+
+10   /   Personalize
+Choose Edit to change a phrase. For this example, the student wants the teacher to slow down.
+
+11   /   Teach it
+Train replaces the starter rhythm with three examples. Watch the two gaps on the left.
+
+12   /   Repetition
+The second example is a little faster. The model learns the spacing between taps relative to the whole rhythm.
+
+13   /   Save
+One last example. The training data and edited words stay in the browser on this device.
+
+14   /   Test
+Try the new pattern more slowly, with gaps of 260 and 1,180 milliseconds. The same words appear.
+
+15   /   The model
+A three-nearest-neighbors classifier compares the first gap divided by total time with nine examples. Nearby examples vote.
+
+16   /   Access
+Use the pad by touch, mouse or Space. Slower mode gives up to four seconds between presses.
+
+17   /   Limits
+TapKind is an everyday communication prototype. It needs a deliberate rhythm and a preview check. It has not been validated with students.

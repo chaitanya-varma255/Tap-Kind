@@ -1,0 +1,32 @@
+PROJECT NAME
+TapKind
+
+ELEVATOR PITCH
+Three taps, one classroom phrase. A tiny on-device model learns personal rhythms, checks for ambiguity and lets the student decide when to speak.
+
+TRACK
+AI + Education
+
+INSPIRATION
+When a teacher moves to the next step, a student may have only a moment to ask for clarification. Finding the right words on a keyboard or a crowded phrase board can take longer. What if the same large button could express three common requests?
+
+WHAT IT DOES
+TapKind translates three taps into a preview of one short message. A student can edit the words, teach a rhythm with three examples and choose a slower input window. The app keeps the words visible and only requests speech after confirmation. Try the evenly spaced pattern first. Then try a quick pair followed by a pause.
+
+HOW IT WORKS
+The app captures two gaps from a mouse, touch or keyboard sequence. It divides the first gap by the total duration. For example, gaps of 200 and 600 milliseconds have the same ratio as 300 and 900. A 3-nearest-neighbors classifier compares the ratio against nine labeled examples in the browser. Training replaces the examples for a phrase. A weak vote, a distant match or a close competing label leads to a retry. Only local English voices are used, and no microphone, external inference service or account is needed.
+
+DESIGN CHALLENGE
+Different rhythms sometimes look similar. Saying the wrong words aloud could be embarrassing. TapKind handles that risk in two places. The classifier can decline a prediction, and a person must approve the words before speech. The app also checks for overlapping rhythms during training.
+
+RESULTS AND LIMITATIONS
+Automated browser checks exercised keyboard input, training, rejection, reset, local persistence and the missing-voice fallback. The demonstration uses scripted taps. These checks do not measure performance with real students. The prototype assumes that someone can make distinct rhythms and check a preview. It is intended for ordinary classroom messages only.
+
+WHAT COULD COME NEXT
+With consent, test whether students find their own rhythms easier to remember than the starter patterns. Measure incorrect selections, retries and time to a correct phrase. Explore a switch-friendly confirmation step.
+
+BUILT WITH
+HTML, CSS, JavaScript, SVG, k-nearest neighbors, Web Speech API, Web Storage
+
+CREDITS AND AI DISCLOSURE
+OpenAI ChatGPT/Codex generated the initial concept, working app, synthetic examples, automated tests, demo video and draft submission text during the event. The app itself uses a local statistical classifier. No earlier project or external training dataset was used.

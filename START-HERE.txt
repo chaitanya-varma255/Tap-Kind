@@ -1,0 +1,25 @@
+TapKind  /  ForgeHacks
+https://forgehacks-december-2026.devpost.com/
+Due 27 December 2026, 10:30 pm IST
+
+Nothing has been uploaded, published or submitted.
+
+1. Open GitHub/index.html in Chrome or Safari. Try the steps in GitHub/README.md.
+2. Review how the code works, contribute your own changes, and document exactly what each team member did. These are AI-generated starting materials. Keep the credits accurate. Do not claim personal work, user tests or results that did not happen. Confirm the current rules with the organizer. Update the screenshots and demo if your changes affect what they show.
+3. At https://github.com/new create a repository named TapKind. A public repository is the simplest way to give judges access. Upload the two files INSIDE the GitHub folder, index.html and README.md, to the root and commit. Never include credentials, personal files or the whole submission bundle. Copy the repository URL.
+4. Preview TapKind-Demo.mp4. Upload your reviewed video to https://studio.youtube.com/ or another host the organizer accepts. Check visibility before copying the link. Demo-script.txt contains the on-screen captions for a voiceover if you choose to record one.
+5. Open your event on Devpost. Continue the project where you invited teammates if a draft already exists. Otherwise choose Start project. Verify the team in Manage team. Only include actual contributors. Use one entry per team.
+6. Adapt Devpost.txt to your team's real work. Enter the title, pitch, description, tools, video link and code link. Use 01-Overview.png for the cover or choose a screenshot you prefer. Add other numbered screenshots to the gallery.
+7. Test both links in a private browser window. Complete all event questions and review the submission. Choose Submit project. Confirm it no longer says Draft and save the confirmation.
+
+EVENT NOTES
+
+Choose the AI + Education track. Have parent or guardian permission if under 18. Use a PUBLIC demo video of three minutes or less. The supplied video is a silent, captioned walkthrough. Test the spoken output on your own machine because the automated browser had no local English voice. If you record your own video, demonstrate the spoken phrase if available.
+
+A useful contribution today would be testing three distinct rhythms with two people. Write down actual correct previews, retries and wrong matches. Describe the test honestly and make a change based on what you observe.
+
+Official rules
+https://forgehacks-december-2026.devpost.com/rules
+
+Devpost submission help
+https://help.devpost.com/article/122-how-to-enter-a-submission
